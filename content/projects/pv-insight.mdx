@@ -63,14 +63,40 @@ RGB와 열화상 이미지는 확인할 수 있는 이상 유형이 달라 각�
 
 ## 핵심 시스템 흐름
 
-<ProjectFlow
+<ServiceArchitecture
+  imageTitle="시스템 아키텍처"
+  imageSrc="/projects/pv-insight/system-architecture.png"
+  imageAlt="태양광 패널 관리 플랫폼 시스템 아키텍처"
+  imageWidth={1672}
+  imageHeight={941}
+  stepsTitle="서비스 흐름"
+  stepsAriaLabel="태양광 패널 분석 처리 단계"
+  showColumnTitles={false}
   steps={[
-    { title: "이미지 등록", description: "사용자 이미지 업로드" },
-    { title: "Spring Boot", description: "분석 Job 생성" },
-    { title: "AWS SQS", description: "작업 메시지 전달" },
-    { title: "FastAPI AI Worker", description: "작업 수신" },
-    { title: "ONNX Runtime", description: "추론·후처리" },
-    { title: "결과 저장·조회", description: "분석 결과 확인" },
+    {
+      title: "이미지 등록",
+      description: "사용자 이미지 업로드",
+    },
+    {
+      title: "Spring Boot",
+      description: "분석 Job 생성",
+    },
+    {
+      title: "AWS SQS",
+      description: "작업 메시지 전달",
+    },
+    {
+      title: "FastAPI AI Worker",
+      description: "작업 수신",
+    },
+    {
+      title: "ONNX Runtime",
+      description: "추론·후처리",
+    },
+    {
+      title: "결과 저장·조회",
+      description: "분석 결과 확인",
+    },
   ]}
 />
 
